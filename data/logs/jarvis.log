@@ -1,0 +1,2 @@
+2026-12-11 12:27:08,419 WARNING FACE_LOGIN is on but face_recognition is not installed.
+2026-12-11 12:36:10,930 WARNING Edge TTS unavailable (The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md); using system voice.

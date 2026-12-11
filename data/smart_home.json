@@ -1,0 +1,5 @@
+{
+  "light": "light.living_room",
+  "fan": "switch.bedroom_fan",
+  "ac": "climate.bedroom_ac"
+}
